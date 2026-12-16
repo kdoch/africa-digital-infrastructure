@@ -1,6 +1,6 @@
 # africa-digital-infrastructure
-Open geospatial research on Africa's digital infrastructure, resource dependencies and environmental footprint.
-# Beyond the Cloud
+
+# Beyond the Cloud - Open geospatial research on Africa's digital infrastructure, resource dependencies and environmental footprint.
 ### Mapping Africa's Digital Infrastructure Footprint
 
 **Beyond the Cloud** is an open geospatial research initiative investigating the environmental and resource dimensions of digital infrastructure development across Africa.
